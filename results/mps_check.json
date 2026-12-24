@@ -1,0 +1,34 @@
+{
+  "bond_dimension": 4000,
+  "n_sites": 32,
+  "norm_minus_1": -4.44089e-15,
+  "rotation_orthogonality": 1.77636e-15,
+  "energy": {
+    "E_mps": -62.26005389805969,
+    "E_from_rdm_file": -62.2600538980595,
+    "diff": -1.84741e-13,
+    "tol": 1e-09
+  },
+  "rdm1": {
+    "trace_minus_32": 1.42109e-14,
+    "max_abs_diff_vs_file": 3.09141e-14,
+    "tol": 1e-08
+  },
+  "rdm2_random_projections": [
+    {
+      "index": 0,
+      "from_mps": -4.862382950098,
+      "from_rdm_file": -4.862382950488,
+      "diff": 3.89425e-10,
+      "tol": 1e-08
+    },
+    {
+      "index": 1,
+      "from_mps": -3.841351515175,
+      "from_rdm_file": -3.841351515194,
+      "diff": 1.91815e-11,
+      "tol": 1e-08
+    }
+  ],
+  "status": "PASS"
+}

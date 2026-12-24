@@ -1,0 +1,16 @@
+{
+  "repo_files": {
+    "data/anderson_impurity_model_4i_28b_32e.fcidump": "9c8ceb3faa39ccb9cf2c15632cdc748e449cf26197ee1e8251092a6bb49ce4b6",
+    "results/summary.json": "4060e99736184bd540319a7a5529f9adac560a5fc297834a5d92a8641e065581",
+    "results/ladder_su2.json": "87277231cda310798ee82549d066ea672b735cc193f0f897ea146530903de7f6",
+    "results/ladder_sz.json": "52f98c01526b3ff53c8045d084b70ab644177d28eb3b69ca21de80ece18ca733",
+    "results/final_state.json": "bb6f7dc25aed968fa27af37ae7327a1cda9a8abcda993a1d7a8dab9aaa2e84d7",
+    "results/mps_check.json": "6e1f6c30d5c943bf162d60b998e7c936716200a6fb016ee9958b3e0fed877759",
+    "verify.py": "938c3d74f2a492abfdd7dd95192904deb285ed5ab0f537b816b80fcfc6934593"
+  },
+  "release_assets": {
+    "final_rdms.npz": "8142b3df7d7a89c2efdc3defe52d4e2f611df2212f97518b48080cbb34c80b7e",
+    "variational_ci_witness.npz": "6684b5e421f0c13865c19f13f6b3a6e8da6e6f762b955584b8f243be9213306b",
+    "mps_su2_M4000.tar.gz": "ad461a1b5ba908d234785e28dbef7a91ad702936b53a159e385f0fbd0d1940a7"
+  }
+}

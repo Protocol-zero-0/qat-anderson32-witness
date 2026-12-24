@@ -1,0 +1,11 @@
+{
+  "basis": "natural_orbitals",
+  "M_state": 4000,
+  "norm_minus_1": -1.22125e-15,
+  "E_dmrg_expectation": -62.26005389805966,
+  "E_from_rdm": -62.26005389805951,
+  "axis_perm": "0312",
+  "wall_s": 469.76,
+  "threads": 32,
+  "peak_rss_GB": 34.587
+}

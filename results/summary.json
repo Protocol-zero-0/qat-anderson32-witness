@@ -1,0 +1,82 @@
+{
+  "hamiltonian": "anderson_impurity_model_4i_28b_32e",
+  "E_dmrg": -62.26005389805966,
+  "E_ci": -62.26003591351947,
+  "delta_vs_skqd": -0.003372069663,
+  "delta_vs_issue5_dmrg_comment": 1.544034234e-08,
+  "headline_ladder": [
+    {
+      "M": 250,
+      "E": -62.2599518872865,
+      "dw": 1.1519642e-05,
+      "wall_s": 21.6,
+      "cum_wall_s": 21.6,
+      "threads": 22,
+      "peak_rss_GB": 0.75,
+      "norm_minus_1": null,
+      "E_source": "energy of the last DMRG sweep; norm not evaluated separately"
+    },
+    {
+      "M": 500,
+      "E": -62.26003138991506,
+      "dw": 1.6960217e-06,
+      "wall_s": 14.1,
+      "cum_wall_s": 35.7,
+      "threads": 22,
+      "peak_rss_GB": 1.71,
+      "norm_minus_1": null,
+      "E_source": "energy of the last DMRG sweep; norm not evaluated separately"
+    },
+    {
+      "M": 1000,
+      "E": -62.26005110444608,
+      "dw": 1.2107153e-07,
+      "wall_s": 68.0,
+      "cum_wall_s": 106.0,
+      "threads": 22,
+      "peak_rss_GB": 4.36,
+      "norm_minus_1": -2.88658e-15,
+      "E_source": "expectation value of the stored state"
+    },
+    {
+      "M": 2000,
+      "E": -62.26005369426186,
+      "dw": 1.0472726e-08,
+      "wall_s": 176.1,
+      "cum_wall_s": 290.6,
+      "threads": 22,
+      "peak_rss_GB": 14.59,
+      "norm_minus_1": 4.44089e-16,
+      "E_source": "expectation value of the stored state"
+    },
+    {
+      "M": 4000,
+      "E": -62.26005389805966,
+      "dw": 5.1710936e-10,
+      "wall_s": 379.7,
+      "cum_wall_s": 700.7,
+      "threads": 22,
+      "peak_rss_GB": 39.59,
+      "norm_minus_1": -1.22125e-15,
+      "E_source": "expectation value of the stored state"
+    }
+  ],
+  "second_dmrg": {
+    "symmetry": "SZ",
+    "basis": "natural_orbitals",
+    "M": 2000,
+    "E": -62.26004961110739,
+    "dw": 1.8116356e-07
+  },
+  "runtime": {
+    "orbital_prep_wall_s": 183.1,
+    "orbital_prep_threads": 10,
+    "ladder_wall_s": 700.7,
+    "ladder_threads": 22,
+    "ladder_core_hours": 4.28,
+    "total_classical_wall_s": 883.8,
+    "first_M_below_skqd": 250,
+    "first_M_below_skqd_wall_s": 21.6,
+    "hardware": "Intel Xeon Platinum 8488C, 32 cores (22 threads used for ladder)"
+  }
+}
